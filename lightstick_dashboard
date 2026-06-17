@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "group": "BTS",
+    "name": "Army Bomb Special Edition",
+    "price": "59.00",
+    "fandom": "ARMY",
+    "features": "Bluetooth 5.0, Central Control Sync"
+  },
+  {
+    "id": "2",
+    "group": "BLACKPINK",
+    "name": "Bi-Ping-Bong Ver. 2",
+    "price": "55.00",
+    "fandom": "BLINK",
+    "features": "Squeak Sound Switch, Live React Mode"
+  },
+  {
+    "id": "3",
+    "group": "TWICE",
+    "name": "Candybong Infinity",
+    "price": "61.50",
+    "fandom": "ONCE",
+    "features": "Touch Control, Rotating Light Effect"
+  },
+  {
+    "id": "4",
+    "group": "Stray Kids",
+    "name": "Nachimbong Ver. 2",
+    "price": "58.00",
+    "fandom": "STAY",
+    "features": "Compass Spin Rim, Custom OLED Screen"
+  }
+]
